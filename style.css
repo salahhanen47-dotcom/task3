@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* Navbar Style */
+.navbar {
+    padding: 20px 0;
+}
+
+.logo {
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    float: right;
+    list-style: none;
+}
+
+.nav-links li {
+    float: left;
+    margin-left: 20px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Clearfix to fix float issues */
+.clear {
+    clear: both;
+}
+
+/* Content Style */
+.hero-content {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin: 10px 0;
+    font-family: 'Times New Roman', serif;
+}
+
+.hero-content .description {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons button {
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0 5px;
+    border-radius: 5px;
+}
+
+.btn-learn {
+    background-color: #b59a5a;
+    color: white;
+}
+
+.btn-contact {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white !important;
+}
+.who-we-are {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.about-img {
+    float: left;
+    width: 50%;
+}
+
+.about-img img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+}
+
+.about-text {
+    float: left;
+    width: 50%;
+    padding-left: 40px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #2d3436;
+    font-family: 'Times New Roman', serif;
+}
+
+.about-text p {
+    color: #636e72;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.features-list {
+    list-style: none;
+}
+
+.features-list li {
+    margin-bottom: 20px;
+    color: #2d3436;
+    display: block;
+}
+
+.features-list .icon {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #dfe6e9;
+    border-radius: 50%;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+.clear {
+    clear: both;
+}
+.our-location {
+    padding: 80px 0;
+    background-color: #f4f4f4;
+}
+
+.location-text {
+    float: left;
+    width: 55%;
+    padding-right: 50px;
+}
+
+.location-text h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #2d3436;
+    font-family: 'Times New Roman', serif;
+}
+
+.location-text p {
+    color: #636e72;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.location-img {
+    float: left;
+    width: 45%;
+}
+
+.location-img img {
+    width: 100%;
+    display: block;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.clear {
+    clear: both;
+}
+.our-baking {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.baking-header {
+    margin-bottom: 50px;
+}
+
+.baking-header h2 {
+    font-size: 32px;
+    color: #2d3436;
+    margin-bottom: 10px;
+}
+
+.baking-header p {
+    color: #636e72;
+}
+
+/* Three columns layout */
+.baking-item {
+    float: left;
+    width: 31%; /* Less than 33% to allow for margins */
+    margin: 0 1.15%;
+    text-align: center;
+}
+
+.baking-item img {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.baking-item h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2d3436;
+}
+
+.baking-item p {
+    color: #636e72;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.clear {
+    clear: both;
+}
+.contact-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.contact-info {
+    float: left;
+    width: 50%;
+    padding-right: 40px;
+}
+
+.contact-info h2 {
+    font-size: 32px;
+    color: #2d3436;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', serif;
+}
+
+.contact-info .subtitle {
+    color: #636e72;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.contact-info h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #2d3436;
+}
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    margin-bottom: 15px;
+    color: #636e72;
+}
+
+.contact-list .icon {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-color: #8d7543; /* Bronze/Brown color from image */
+    border-radius: 50%;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+/* Right Column Style */
+.contact-map {
+    float: left;
+    width: 50%;
+}
+
+.map-box {
+    width: 100%;
+    height: 400px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    display: flex; /* Just to center the text inside placeholder */
+    align-items: center;
+    justify-content: center;
+}
+
+.clear {
+    clear: both;
+}
+/* Container must be present to center content */
+.site-footer {
+    background-color: #212121; /* Dark background like the image */
+    color: #aaaaaa; /* Light gray text for description */
+    padding: 80px 0 40px; /* Top padding and bottom padding */
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 4 columns layout using float */
+.footer-top {
+    margin-bottom: 60px;
+}
+
+.footer-col {
+    float: left;
+    width: 25%; /* 4 columns = 100/4 */
+    padding: 0 15px; /* Spacing between columns */
+}
+
+/* Headers style in columns */
+.site-footer h3 {
+    color: #ffffff; /* White titles */
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* List styles (removing bullets) */
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Styles for lists in columns 2 and 3 */
+.simple-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #333333; /* Dark gray separator line */
+}
+
+.simple-list li:last-child {
+    border-bottom: none; /* Remove line from last item */
+}
+
+/* Contact List Icons (Simplified for now) */
+.contact-icon-list li {
+    padding: 10px 0;
+    position: relative;
+    padding-left: 30px; /* Space for icons */
+}
+
+/* Bottom Footer (Logo) */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333333; /* Separator line between top and bottom */
+    padding-top: 50px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo img {
+    height: 60px; /* Adjust height as needed */
+    margin-right: 15px;
+}
+
+.footer-logo span {
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Times New Roman', serif;
+}
+
+/* Specific text color for Column 1 subtext */
+.champions {
+    color: #888888;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.clear {
+    clear: both;
+}
